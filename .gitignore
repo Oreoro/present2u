@@ -26,3 +26,5 @@ cloudflare/.dev.vars
 
 # Generated exports (regenerate with `bin/p2u export`)
 /*.html
+config.bat
+node_modules

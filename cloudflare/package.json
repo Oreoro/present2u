@@ -2,10 +2,10 @@
   "name": "present2u-cloudflare",
   "private": true,
   "version": "2.0.0",
-  "description": "Present2u Cloud — P2U/1 compiler at the edge, native render in a container",
+  "description": "Present2u Cloud \u2014 P2U/1 compiler at the edge, native render in a container",
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
+    "dev": "node init && wrangler dev",
     "deploy": "wrangler deploy",
     "tail": "wrangler tail",
     "setup": "./setup.sh",
