@@ -6,8 +6,8 @@
   "description": "Native render service for Present2u Cloud (d2, typst, pdflatex, chrome)",
   "main": "server.mjs",
   "scripts": {
-    "start": "node server.mjs",
-    "build": "docker build -t present2u-renderer .",
-    "run": "docker run --rm -p 8080:8080 present2u-renderer"
+    "start": "node init && node server.mjs",
+    "build": "node init && docker build -t present2u-renderer .",
+    "run": "node init && docker run --rm -p 8080:8080 present2u-renderer"
   }
 }
